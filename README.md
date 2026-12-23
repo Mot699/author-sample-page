@@ -2,6 +2,8 @@
 
 Put an opening scene on your own website and invite readers to join your existing newsletter. The page is a single HTML file. It needs no theme, JavaScript, fonts, accounts or build step. A reader can open the saved file offline. Following the signup link needs a connection.
 
+Directory submission to [ToolIndex](https://toolindex.org/).
+
 **Try a deliberate mistake.** Open `index.html` in a browser and look at the address behind the button. It points to example.org. Leave it that way for now. In this folder, with Python 3.9 or newer, run
 
 ```sh
@@ -31,5 +33,3 @@ Maintained by the makers of Proofwork. The optional First Page service offers cu
 In First Page, choose **Download index.html** for this checker. The combined HTML and EPUB download has two links, so it will trigger a warning even when both links work. Test that version manually by saving the EPUB and opening the signup page separately. The optional custom layout service costs US$29.
 
 If you report a problem, mention how you found the checker and which export you used. Share only a made-up example. Keep book text, addresses and private links out of public issues.
-
-Directory submission to [ToolIndex](https://toolindex.org/).
