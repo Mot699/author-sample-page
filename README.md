@@ -25,3 +25,11 @@ For a serial, end at a decision and say when the next scene arrives. For nonfict
 For contributors, run `python3 -B -m unittest test_sample`. The tests do not visit any link.
 
 Maintained by the makers of Proofwork. The optional First Page service offers custom layout work separately. The example story, code and instructions were created with AI assistance. You may use, edit and redistribute these files, including in commercial projects. They are provided without warranty.
+
+## Which export should I check?
+
+In First Page, choose **Download index.html** for this checker. The combined HTML and EPUB download has two links, so it will trigger a warning even when both links work. Test that version manually by saving the EPUB and opening the signup page separately. The optional custom layout service costs US$29.
+
+If you report a problem, mention how you found the checker and which export you used. Share only a made-up example. Keep book text, addresses and private links out of public issues.
+
+Directory submission to [ToolIndex](https://toolindex.org/).
